@@ -1819,6 +1819,18 @@
       "timestamp": 1783780602
     }
   ],
+  "deltarune": [
+    {
+      "filename": "tecno_tecno_li9-1795907885.json",
+      "device_model": "Tecno TECNO LI9",
+      "gpu": "Mali-G57 MC2",
+      "ram": "12GB",
+      "storage": "228GB",
+      "notes": "",
+      "config_title": "Deltarune",
+      "timestamp": 1795907885
+    }
+  ],
   "demon_slayer__kimetsu_no_yaiba__the_hinokami_chronicles": [
     {
       "filename": "nothing_a001t-1793420216.json",

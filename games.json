@@ -855,6 +855,15 @@
     "mali_count": 3
   },
   {
+    "id": "deltarune",
+    "name": "Deltarune",
+    "steam_id": null,
+    "community_image": "https://cdn2.steamgriddb.com/grid/bcecd9dbca36bf99adc4793d9e266d1f.png",
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "demon_slayer__kimetsu_no_yaiba__the_hinokami_chronicles",
     "name": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles",
     "steam_id": null,
