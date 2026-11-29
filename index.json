@@ -4801,6 +4801,18 @@
       "timestamp": 1794666191
     }
   ],
+  "motogp_17": [
+    {
+      "filename": "samsung_sm_a176b-1795975614.json",
+      "device_model": "Samsung SM-A176B",
+      "gpu": "Mali-G68",
+      "ram": "8GB",
+      "storage": "224GB",
+      "notes": "konsol gamepad",
+      "config_title": "Control Stik Joystick",
+      "timestamp": 1795975614
+    }
+  ],
   "motorslice": [
     {
       "filename": "ulefone-armor_28_ultra-1786711424.json",
