@@ -2529,6 +2529,15 @@
     "mali_count": 5
   },
   {
+    "id": "pes2019",
+    "name": "PES2019",
+    "steam_id": null,
+    "community_image": null,
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "pharaoh__a_new_era",
     "name": "Pharaoh: A New Era",
     "steam_id": null,

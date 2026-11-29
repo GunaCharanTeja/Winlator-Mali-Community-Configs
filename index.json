@@ -5619,6 +5619,18 @@
       "timestamp": 1787932395
     }
   ],
+  "pes2019": [
+    {
+      "filename": "xiaomi_2511fpc34g-1795956770.json",
+      "device_model": "Xiaomi 2511FPC34G",
+      "gpu": "Mali-G720 MC8",
+      "ram": "12GB",
+      "storage": "479GB",
+      "notes": "Be kind",
+      "config_title": "PES2019",
+      "timestamp": 1795956770
+    }
+  ],
   "pes_dream_patch_(program)": [
     {
       "filename": "xiaomi-2412dpc0ai-1788476383.json",
