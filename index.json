@@ -5723,6 +5723,18 @@
       "timestamp": 1787429762
     }
   ],
+  "posemod64": [
+    {
+      "filename": "lenovo_tb336fu-1795958576.json",
+      "device_model": "Lenovo TB336FU",
+      "gpu": "Mali-G57 MC2",
+      "ram": "8GB",
+      "storage": "107GB",
+      "notes": "hsjs",
+      "config_title": "HAI",
+      "timestamp": 1795958576
+    }
+  ],
   "postal_2": [
     {
       "filename": "realme-rmx3741-1786208448.json",
