@@ -5165,6 +5165,18 @@
       "timestamp": 1790544964
     }
   ],
+  "nfs_hot_pursuit": [
+    {
+      "filename": "realme_rmx5061-1796124697.json",
+      "device_model": "Realme RMX5061",
+      "gpu": "Mali-G720-Immortalis MC12",
+      "ram": "8GB",
+      "storage": "222GB",
+      "notes": "",
+      "config_title": "Need For Speed Hot Pursuit",
+      "timestamp": 1796124697
+    }
+  ],
   "nfs_shift_2": [
     {
       "filename": "xiaomi-2511fpc34g-1788469561.json",
