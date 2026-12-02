@@ -2225,6 +2225,18 @@
       "timestamp": 1787293466
     }
   ],
+  "dmc__devil_may_cry": [
+    {
+      "filename": "xiaomi_2412dpc0ag-1796239470.json",
+      "device_model": "Xiaomi 2412DPC0AG",
+      "gpu": "Mali-G720 MC7",
+      "ram": "12GB",
+      "storage": "480GB",
+      "notes": "60+FPS Max settings",
+      "config_title": "Mali G720 MC7",
+      "timestamp": 1796239470
+    }
+  ],
   "dmc_devil_may_cry": [
     {
       "filename": "xiaomi-2412dpc0ag-1786979952.json",
