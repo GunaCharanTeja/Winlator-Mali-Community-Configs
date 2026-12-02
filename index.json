@@ -7563,6 +7563,16 @@
   ],
   "tomb_raider": [
     {
+      "filename": "samsung_sm_a165m-1796246973.json",
+      "device_model": "Samsung SM-A165M",
+      "gpu": "Mali-G57 MC2",
+      "ram": "4GB",
+      "storage": "106GB",
+      "notes": "lo proje en un Samsung a16 4g(procesador helio g99 y 4 de ram)y va bastante estable",
+      "config_title": "Configuración Para Tomb Raider 2013",
+      "timestamp": 1796246973
+    },
+    {
       "filename": "xiaomi_2412dpc0ag-1795380240.json",
       "device_model": "Xiaomi 2412DPC0AG",
       "gpu": "Mali-G720 MC7",
