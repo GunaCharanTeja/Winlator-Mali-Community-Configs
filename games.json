@@ -3294,6 +3294,15 @@
     "mali_count": 1
   },
   {
+    "id": "stronghold_crusader_extreme_hd",
+    "name": "Stronghold Crusader Extreme HD",
+    "steam_id": null,
+    "community_image": null,
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "tales_from_the_borderlands",
     "name": "Tales from the Borderlands",
     "steam_id": null,
