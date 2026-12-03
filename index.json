@@ -5725,6 +5725,16 @@
   ],
   "playgtav": [
     {
+      "filename": "tecno_tecno_ck6-1796333164.json",
+      "device_model": "Tecno TECNO CK6",
+      "gpu": "Mali-G52 MC2",
+      "ram": "8GB",
+      "storage": "221GB",
+      "notes": "2026",
+      "config_title": "Gta 5",
+      "timestamp": 1796333164
+    },
+    {
       "filename": "xiaomi-2311drk48i-1788775539.json",
       "device_model": "Xiaomi 2311DRK48I",
       "gpu": "Mali-G615 MC6",
