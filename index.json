@@ -4511,6 +4511,18 @@
       "timestamp": 1789519266
     }
   ],
+  "mbaa": [
+    {
+      "filename": "motorola_moto_g24-1796406611.json",
+      "device_model": "Motorola moto g24",
+      "gpu": "Mali-G52 MC2",
+      "ram": "8GB",
+      "storage": "107GB",
+      "notes": "",
+      "config_title": "MBAACC",
+      "timestamp": 1796406611
+    }
+  ],
   "media_circus": [
     {
       "filename": "samsung-sm_a566b-1791293472.json",
