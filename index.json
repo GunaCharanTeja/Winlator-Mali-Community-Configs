@@ -7763,6 +7763,18 @@
       "timestamp": 1794454501
     }
   ],
+  "village_in_the_shade": [
+    {
+      "filename": "realme_rmx3561-1796368522.json",
+      "device_model": "Realme RMX3561",
+      "gpu": "Mali-G610 MC6",
+      "ram": "8GB",
+      "storage": "225GB",
+      "notes": "mantap",
+      "config_title": "mali mc6 g610",
+      "timestamp": 1796368522
+    }
+  ],
   "vrq_test": [
     {
       "filename": "shenqijiyuan_z2570n-1793282851.json",

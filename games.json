@@ -3618,6 +3618,15 @@
     "mali_count": 1
   },
   {
+    "id": "village_in_the_shade",
+    "name": "Village in the Shade",
+    "steam_id": null,
+    "community_image": null,
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "vrq_test",
     "name": "VRQ Test",
     "steam_id": null,
