@@ -2034,6 +2034,15 @@
     "mali_count": 3
   },
   {
+    "id": "metal_gear_solid_v__ground_zeroes",
+    "name": "Metal Gear Solid V: Ground Zeroes",
+    "steam_id": null,
+    "community_image": "https://cdn2.steamgriddb.com/grid/32aece02c17ad362892d6151b851762c.jpg",
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "metal_gear_solid_v__the_phantom_pain",
     "name": "Metal Gear Solid V: The Phantom Pain",
     "steam_id": null,
