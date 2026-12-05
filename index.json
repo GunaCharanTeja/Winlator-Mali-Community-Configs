@@ -5381,6 +5381,18 @@
       "timestamp": 1785906487
     }
   ],
+  "ns3fb": [
+    {
+      "filename": "wingtech_celero5g-1796492996.json",
+      "device_model": "Wingtech Celero5G",
+      "gpu": "Mali-G57 MC2",
+      "ram": "4GB",
+      "storage": "52GB",
+      "notes": "",
+      "config_title": "NARUTO STORM 3",
+      "timestamp": 1796492996
+    }
+  ],
   "nsuns4": [
     {
       "filename": "infinix_infinix_x6876-1795317501.json",
