@@ -5761,6 +5761,16 @@
   ],
   "pes2019": [
     {
+      "filename": "xiaomi_2412dpc0ag-1796589028.json",
+      "device_model": "Xiaomi 2412DPC0AG",
+      "gpu": "Mali-G720 MC7",
+      "ram": "8GB",
+      "storage": "225GB",
+      "notes": "pega 35-50 fps no low",
+      "config_title": "RODA LISO 8GB RAM",
+      "timestamp": 1796589028
+    },
+    {
       "filename": "xiaomi_2511fpc34g-1795956770.json",
       "device_model": "Xiaomi 2511FPC34G",
       "gpu": "Mali-G720 MC8",
