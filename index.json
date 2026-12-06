@@ -5747,6 +5747,18 @@
       "timestamp": 1787932395
     }
   ],
+  "pes2018": [
+    {
+      "filename": "xiaomi_2412dpc0ag-1796589002.json",
+      "device_model": "Xiaomi 2412DPC0AG",
+      "gpu": "Mali-G720 MC7",
+      "ram": "8GB",
+      "storage": "225GB",
+      "notes": "pega 40-50 fps no low",
+      "config_title": "PES 18 LISO 8GB RAM",
+      "timestamp": 1796589002
+    }
+  ],
   "pes2019": [
     {
       "filename": "xiaomi_2511fpc34g-1795956770.json",

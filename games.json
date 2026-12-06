@@ -2610,6 +2610,15 @@
     "mali_count": 6
   },
   {
+    "id": "pes2018",
+    "name": "PES2018",
+    "steam_id": null,
+    "community_image": null,
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "pes2019",
     "name": "PES2019",
     "steam_id": null,
