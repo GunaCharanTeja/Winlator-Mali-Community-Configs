@@ -945,6 +945,15 @@
     "mali_count": 2
   },
   {
+    "id": "devilmaycry4_dx9",
+    "name": "DevilMayCry4_DX9",
+    "steam_id": null,
+    "community_image": null,
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "dirt_3_complete_edition",
     "name": "DiRT 3: Complete Edition",
     "steam_id": null,

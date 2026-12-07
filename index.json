@@ -2149,6 +2149,18 @@
       "timestamp": 1785068109
     }
   ],
+  "devilmaycry4_dx9": [
+    {
+      "filename": "motorola_moto_g86_5g-1796627161.json",
+      "device_model": "Motorola moto g86 5G",
+      "gpu": "Mali-G615 MC2",
+      "ram": "8GB",
+      "storage": "226GB",
+      "notes": "Mali-G15 MC2",
+      "config_title": "DEVIL MAY CRY MOTOG86",
+      "timestamp": 1796627161
+    }
+  ],
   "dirt_3_complete_edition": [
     {
       "filename": "daria-dm_b70104-1784142207.json",
