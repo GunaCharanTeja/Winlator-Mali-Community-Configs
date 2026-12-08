@@ -3051,6 +3051,16 @@
   ],
   "fifa_19": [
     {
+      "filename": "samsung_sm_x230-1796738301.json",
+      "device_model": "Samsung SM-X230",
+      "gpu": "Mali-G615 MC2",
+      "ram": "8GB",
+      "storage": "223GB",
+      "notes": "",
+      "config_title": "26",
+      "timestamp": 1796738301
+    },
+    {
       "filename": "samsung_sm_x730-1794125931.json",
       "device_model": "Samsung SM-X730",
       "gpu": "Mali-G925-Immortalis MC12",
