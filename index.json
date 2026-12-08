@@ -8027,6 +8027,18 @@
       "timestamp": 1790762205
     }
   ],
+  "wow_hentai_": [
+    {
+      "filename": "tecno_tecno_bg6-1796773380.json",
+      "device_model": "Tecno TECNO BG6",
+      "gpu": "Mali-G57",
+      "ram": "3GB",
+      "storage": "52GB",
+      "notes": "Tecno Spark Go 2024 Unisoc T606, GPU Mali G57 MP1, RAM 3+3",
+      "config_title": "World of Warcraft Classic 1.12",
+      "timestamp": 1796773380
+    }
+  ],
   "wwe_2k19": [
     {
       "filename": "xiaomi_m2012k11ag-1794970495.json",
