@@ -8117,6 +8117,18 @@
       "timestamp": 1794433956
     }
   ],
+  "wolfenstein_3d": [
+    {
+      "filename": "xiaomi_2412dpc0ag-1796816473.json",
+      "device_model": "Xiaomi 2412DPC0AG",
+      "gpu": "Mali-G720 MC7",
+      "ram": "12GB",
+      "storage": "480GB",
+      "notes": "solid 60fps in Max settings",
+      "config_title": "For Mali G720 MC7",
+      "timestamp": 1796816473
+    }
+  ],
   "wolverine": [
     {
       "filename": "samsung_sm_a356e-1792715162.json",

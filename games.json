@@ -3816,6 +3816,15 @@
     "mali_count": 1
   },
   {
+    "id": "wolfenstein_3d",
+    "name": "Wolfenstein 3D",
+    "steam_id": null,
+    "community_image": "https://cdn2.steamgriddb.com/grid/98367070c9f8a9f7387c5344b0c268ee.jpg",
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "wolverine",
     "name": "Wolverine",
     "steam_id": null,
