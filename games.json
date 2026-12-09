@@ -1170,6 +1170,15 @@
     "mali_count": 4
   },
   {
+    "id": "f_e_a_r__2__project_origin",
+    "name": "F.E.A.R. 2: Project Origin",
+    "steam_id": null,
+    "community_image": "https://cdn2.steamgriddb.com/grid/59e0b2658e9f2e77f8d4d83f8d07ca84.png",
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "f1_2011",
     "name": "F1 2011",
     "steam_id": null,

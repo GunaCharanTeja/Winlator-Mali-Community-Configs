@@ -2707,6 +2707,18 @@
       "timestamp": 1785569145
     }
   ],
+  "f_e_a_r__2__project_origin": [
+    {
+      "filename": "xiaomi_2412dpc0ag-1796813155.json",
+      "device_model": "Xiaomi 2412DPC0AG",
+      "gpu": "Mali-G720 MC7",
+      "ram": "12GB",
+      "storage": "480GB",
+      "notes": "90-140FPS in 900p and 1600×720p Max settings\n\ncan be drop under 70fps in certain areas.",
+      "config_title": "For Mali G720 MC7",
+      "timestamp": 1796813155
+    }
+  ],
   "fable_-_the_lost_chapters": [
     {
       "filename": "xiaomi-23090ra98g-1789402983.json",
