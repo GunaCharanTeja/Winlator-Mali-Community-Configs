@@ -2007,6 +2007,15 @@
     "mali_count": 1
   },
   {
+    "id": "lobotomy_corporation",
+    "name": "Lobotomy Corporation",
+    "steam_id": null,
+    "community_image": "https://cdn2.steamgriddb.com/grid/68070ad04d0688bec120b52406c1866d.png",
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "lok_digital",
     "name": "LOK Digital",
     "steam_id": null,

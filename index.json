@@ -4535,6 +4535,18 @@
       "timestamp": 1788101973
     }
   ],
+  "lobotomy_corporation": [
+    {
+      "filename": "xiaomi_24040rn64y-1796833951.json",
+      "device_model": "Xiaomi 24040RN64Y",
+      "gpu": "Mali-G52 MC2",
+      "ram": "8GB",
+      "storage": "225GB",
+      "notes": "",
+      "config_title": "mali G52 mc2",
+      "timestamp": 1796833951
+    }
+  ],
   "lok_digital": [
     {
       "filename": "xiaomi-2311drk48g-1783892739.json",
