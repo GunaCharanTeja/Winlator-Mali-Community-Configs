@@ -405,6 +405,15 @@
     "mali_count": 1
   },
   {
+    "id": "bioshock",
+    "name": "BioShock",
+    "steam_id": null,
+    "community_image": "https://cdn2.steamgriddb.com/grid/c5bfda6e9fbfc1ed7f118820cb88e985.jpg",
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "bioshock_infinite",
     "name": "BioShock Infinite",
     "steam_id": null,
