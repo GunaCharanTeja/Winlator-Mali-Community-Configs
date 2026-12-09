@@ -1125,6 +1125,15 @@
     "mali_count": 1
   },
   {
+    "id": "dying_light",
+    "name": "Dying Light",
+    "steam_id": null,
+    "community_image": "https://cdn2.steamgriddb.com/grid/0e4b16b7f6fea87981ad11321565bb9b.png",
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "dyinglightgame",
     "name": "DyingLightGame",
     "steam_id": null,
