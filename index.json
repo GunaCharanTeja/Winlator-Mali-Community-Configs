@@ -1797,6 +1797,18 @@
       "timestamp": 1793027497
     }
   ],
+  "dead_rising": [
+    {
+      "filename": "oppo_cph2689-1796816163.json",
+      "device_model": "Oppo CPH2689",
+      "gpu": "Mali-G615 MC6",
+      "ram": "12GB",
+      "storage": "220GB",
+      "notes": "",
+      "config_title": "Dead Rising3",
+      "timestamp": 1796816163
+    }
+  ],
   "dead_space": [
     {
       "filename": "samsung-sm_a217m-1789058047.json",

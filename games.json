@@ -846,6 +846,15 @@
     "mali_count": 0
   },
   {
+    "id": "dead_rising",
+    "name": "Dead Rising",
+    "steam_id": null,
+    "community_image": "https://cdn2.steamgriddb.com/grid/5805e952a7f7f32adb3f308169958bc1.jpg",
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "dead_space",
     "name": "Dead Space",
     "steam_id": null,
