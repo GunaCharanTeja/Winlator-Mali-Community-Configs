@@ -4467,6 +4467,16 @@
   ],
   "mad_max": [
     {
+      "filename": "xiaomi_2412dpc0ag-1796812401.json",
+      "device_model": "Xiaomi 2412DPC0AG",
+      "gpu": "Mali-G720 MC7",
+      "ram": "12GB",
+      "storage": "480GB",
+      "notes": "60-80Fps in 720p high settings. but turn off anti aliasing and ambient occlusion for highest fps.\n\nturn off battery optimization if u want. game has some occasional drops to 40fps with battery optimization on.\n\nturning off increase power usage too",
+      "config_title": "For Mali G720",
+      "timestamp": 1796812401
+    },
+    {
       "filename": "xiaomi_2311drk48g-1795645970.json",
       "device_model": "Xiaomi 2311DRK48G",
       "gpu": "Mali-G615 MC6",
