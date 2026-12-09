@@ -6099,6 +6099,16 @@
   ],
   "prototype": [
     {
+      "filename": "xiaomi_2412dpc0ag-1796813254.json",
+      "device_model": "Xiaomi 2412DPC0AG",
+      "gpu": "Mali-G720 MC7",
+      "ram": "12GB",
+      "storage": "480GB",
+      "notes": "90+FPS avg with Max settings. still drop under 70fps.\n\nFEX_STRICTINPROCESSSPLITLOCKS=1\nto fix core affinity issue",
+      "config_title": "For Mali G720 MC7",
+      "timestamp": 1796813254
+    },
+    {
       "filename": "motorola_moto_g15-1793397826.json",
       "device_model": "Motorola moto g15",
       "gpu": "Mali-G52 MC2",
