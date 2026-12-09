@@ -4381,6 +4381,18 @@
       "timestamp": 1786042614
     }
   ],
+  "killing_floor": [
+    {
+      "filename": "xiaomi_2412dpc0ag-1796816442.json",
+      "device_model": "Xiaomi 2412DPC0AG",
+      "gpu": "Mali-G720 MC7",
+      "ram": "12GB",
+      "storage": "480GB",
+      "notes": "120+FPS.\n\ngame has a fps drop issue due to a CPU bottleneck(single threaded game ig).",
+      "config_title": "For Mali G720 MC7",
+      "timestamp": 1796816442
+    }
+  ],
   "l4d2_launcher": [
     {
       "filename": "infinix-infinix_x6525-1790152883.json",
