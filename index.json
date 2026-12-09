@@ -8269,6 +8269,16 @@
   ],
   "zombie_army_trilogy": [
     {
+      "filename": "xiaomi_2412dpc0ag-1796816783.json",
+      "device_model": "Xiaomi 2412DPC0AG",
+      "gpu": "Mali-G720 MC7",
+      "ram": "12GB",
+      "storage": "480GB",
+      "notes": "60-75Fps.\n\ndon't use DXVK 1.9.x and lower",
+      "config_title": "For Mali G720 MC7",
+      "timestamp": 1796816783
+    },
+    {
       "filename": "xiaomi-2412dpc0ai-1786580344.json",
       "device_model": "Xiaomi 2412DPC0AI",
       "gpu": "Mali-G720 MC7",
