@@ -2977,6 +2977,18 @@
       "timestamp": 1786894190
     }
   ],
+  "far_cry_3_blood_dragon": [
+    {
+      "filename": "xiaomi_2412dpc0ag-1796812990.json",
+      "device_model": "Xiaomi 2412DPC0AG",
+      "gpu": "Mali-G720 MC7",
+      "ram": "12GB",
+      "storage": "480GB",
+      "notes": "75+FPS. still has  some temporal fps drops in to 50s while moving camera \n\ngraphics settings \ntextures quality -medium\nshadows -medium\ngeometry-low\nwater-low\npostFX-low\n\nrest of the settings at Max",
+      "config_title": "For Mali G720 MC7",
+      "timestamp": 1796812990
+    }
+  ],
   "fear": [
     {
       "filename": "xiaomi-2412dpc0ai-1784228750.json",
