@@ -7287,6 +7287,18 @@
       "timestamp": 1785199022
     }
   ],
+  "spec_ops__the_line": [
+    {
+      "filename": "xiaomi_2412dpc0ag-1796816728.json",
+      "device_model": "Xiaomi 2412DPC0AG",
+      "gpu": "Mali-G720 MC7",
+      "ram": "12GB",
+      "storage": "480GB",
+      "notes": "40-100FPS. Game has a shader compile issue ( I think it is). Fps is gradually increase up to 90FPS if u do nothing and instantly drop in to 40s if u start to do something",
+      "config_title": "For Mali G720 MC7",
+      "timestamp": 1796816728
+    }
+  ],
   "speed": [
     {
       "filename": "vivo_v2058-1793622085.json",

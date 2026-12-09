@@ -3321,6 +3321,15 @@
     "mali_count": 3
   },
   {
+    "id": "spec_ops__the_line",
+    "name": "Spec Ops: The Line",
+    "steam_id": null,
+    "community_image": "https://cdn2.steamgriddb.com/grid/131e7d3a3a58e1a5d060d0b515976ad1.png",
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "speed",
     "name": "Speed",
     "steam_id": null,
