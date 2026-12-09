@@ -873,6 +873,16 @@
   ],
   "bioshock_infinite": [
     {
+      "filename": "xiaomi_2412dpc0ag-1796816204.json",
+      "device_model": "Xiaomi 2412DPC0AG",
+      "gpu": "Mali-G720 MC7",
+      "ram": "12GB",
+      "storage": "480GB",
+      "notes": "80+Fps in high settings. game has some stutters too.\n\nif u got a freezing issue in loading screen, clear the emulator cache and change the FEX  version currently using.\nsometimes u have to repeat it",
+      "config_title": "For Mali G720 MC7",
+      "timestamp": 1796816204
+    },
+    {
       "filename": "xiaomi_2412dpc0ag-1794433726.json",
       "device_model": "Xiaomi 2412DPC0AG",
       "gpu": "Mali-G720 MC7",
