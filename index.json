@@ -4027,6 +4027,18 @@
       "timestamp": 1793973234
     }
   ],
+  "hi_fi_rush": [
+    {
+      "filename": "xiaomi_2412dpc0ag-1796816286.json",
+      "device_model": "Xiaomi 2412DPC0AG",
+      "gpu": "Mali-G720 MC7",
+      "ram": "12GB",
+      "storage": "480GB",
+      "notes": "50+Fps in high settings.\n\ngames has stuttering issue. I recommend to avoid UE4 games until things getting good",
+      "config_title": "For Mali G720 MC7",
+      "timestamp": 1796816286
+    }
+  ],
   "hitman_absolution": [
     {
       "filename": "realme-realme_note_60-1788114419.json",

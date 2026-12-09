@@ -1746,6 +1746,15 @@
     "mali_count": 1
   },
   {
+    "id": "hi_fi_rush",
+    "name": "Hi-Fi RUSH",
+    "steam_id": null,
+    "community_image": "https://cdn2.steamgriddb.com/grid/660b9c3b98047c5464051f4283ba1111.png",
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "hitman_absolution",
     "name": "Hitman: Absolution",
     "steam_id": null,
