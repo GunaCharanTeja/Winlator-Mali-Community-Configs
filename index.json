@@ -803,6 +803,18 @@
       "timestamp": 1786317642
     }
   ],
+  "bh6": [
+    {
+      "filename": "infinix_infinix_x6531-1796907256.json",
+      "device_model": "Infinix Infinix X6531",
+      "gpu": "Mali-G52 MC2",
+      "ram": "4GB",
+      "storage": "224GB",
+      "notes": "gama baja G81",
+      "config_title": "Resident Evil 6",
+      "timestamp": 1796907256
+    }
+  ],
   "big_fox_family_time": [
     {
       "filename": "xiaomi_2511fpc34g-1794149121.json",
