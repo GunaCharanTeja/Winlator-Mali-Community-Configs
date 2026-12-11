@@ -5287,6 +5287,18 @@
       "timestamp": 1794240505
     }
   ],
+  "need_for_speed": [
+    {
+      "filename": "infinix_infinix_x6891-1796983294.json",
+      "device_model": "Infinix Infinix X6891",
+      "gpu": "Mali-G720 MC7",
+      "ram": "12GB",
+      "storage": "221GB",
+      "notes": "Mali G720",
+      "config_title": "NFS MW (2012)",
+      "timestamp": 1796983294
+    }
+  ],
   "need_for_speed__hot_pursuit": [
     {
       "filename": "infinix_infinix_x6873-1793337314.json",
