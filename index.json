@@ -6361,6 +6361,16 @@
   ],
   "raw_data": [
     {
+      "filename": "oppo_cph2761-1797009882.json",
+      "device_model": "Oppo CPH2761",
+      "gpu": "Mali-G720 MC7",
+      "ram": "8GB",
+      "storage": "223GB",
+      "notes": "working 30 to 50 fps gameplay \ndimencity 8450\nmali g720 mc7",
+      "config_title": "Dead Island",
+      "timestamp": 1797009882
+    },
+    {
       "filename": "xiaomi_23028ra60l-1793027480.json",
       "device_model": "Xiaomi 23028RA60L",
       "gpu": "Adreno (TM) 610",
