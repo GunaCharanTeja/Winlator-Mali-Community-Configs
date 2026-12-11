@@ -1481,6 +1481,16 @@
   ],
   "cuphead": [
     {
+      "filename": "infinix_infinix_x6891-1796983323.json",
+      "device_model": "Infinix Infinix X6891",
+      "gpu": "Mali-G720 MC7",
+      "ram": "12GB",
+      "storage": "221GB",
+      "notes": "Mali g720",
+      "config_title": "Cuphead",
+      "timestamp": 1796983323
+    },
+    {
       "filename": "xiaomi_2407fpn8eg-1793582860.json",
       "device_model": "Xiaomi 2407FPN8EG",
       "gpu": "Mali-G720-Immortalis MC12",
