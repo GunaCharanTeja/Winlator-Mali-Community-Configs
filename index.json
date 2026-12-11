@@ -3503,6 +3503,18 @@
       "timestamp": 1791569472
     }
   ],
+  "grand_theft_auto_iv__the_complete_edition": [
+    {
+      "filename": "infinix_infinix_x6891-1796983251.json",
+      "device_model": "Infinix Infinix X6891",
+      "gpu": "Mali-G720 MC7",
+      "ram": "12GB",
+      "storage": "221GB",
+      "notes": "For MALI G720\n (can try on other mali gpus, not guaranteed to work)",
+      "config_title": "GTA 4",
+      "timestamp": 1796983251
+    }
+  ],
   "grand_theft_auto_iv_the_complete_edition": [
     {
       "filename": "xiaomi-2412dpc0ag-1788454677.json",

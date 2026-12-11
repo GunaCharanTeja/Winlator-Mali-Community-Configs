@@ -1593,6 +1593,15 @@
     "mali_count": 1
   },
   {
+    "id": "grand_theft_auto_iv__the_complete_edition",
+    "name": "Grand Theft Auto IV: The Complete Edition",
+    "steam_id": null,
+    "community_image": "https://cdn2.steamgriddb.com/grid/27f4110eefaaf01b95c21f5253401c41.jpg",
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "grand_theft_auto_iv_the_complete_edition",
     "name": "Grand Theft Auto IV: The Complete Edition",
     "steam_id": null,
