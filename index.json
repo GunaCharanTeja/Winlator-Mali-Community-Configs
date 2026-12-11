@@ -6445,6 +6445,16 @@
   ],
   "resident_evil_2": [
     {
+      "filename": "infinix_infinix_x6891-1796964398.json",
+      "device_model": "Infinix Infinix X6891",
+      "gpu": "Mali-G720 MC7",
+      "ram": "12GB",
+      "storage": "221GB",
+      "notes": "Mali G720\nDimensity 8400/8500\nUse frame gen auto make max frame rate to 30 fps",
+      "config_title": "Resident Evil 2 Remake",
+      "timestamp": 1796964398
+    },
+    {
       "filename": "samsung_sm_a356e-1794146613.json",
       "device_model": "Samsung SM-A356E",
       "gpu": "Mali-G68",
