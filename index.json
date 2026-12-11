@@ -8159,6 +8159,18 @@
       "timestamp": 1795014793
     }
   ],
+  "webbed": [
+    {
+      "filename": "zte_zte_8050-1796995332.json",
+      "device_model": "Zte ZTE 8050",
+      "gpu": "Mali-G57",
+      "ram": "4GB",
+      "storage": "226GB",
+      "notes": "to mali g57:\n\n~27 to 33 FPS in big zones \n~45 to 60 in small zones\n\nin pause menú, menú 60 FPS\nin initial menú, 45  to 50\n\nrecommendations:\ndisable Depth of field\ndisable Vsync",
+      "config_title": "Webbed 1.0",
+      "timestamp": 1796995332
+    }
+  ],
   "well_dweller": [
     {
       "filename": "xiaomi_2510dra23g-1794576594.json",

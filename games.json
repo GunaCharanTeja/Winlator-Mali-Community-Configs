@@ -3825,6 +3825,15 @@
     "mali_count": 2
   },
   {
+    "id": "webbed",
+    "name": "Webbed",
+    "steam_id": null,
+    "community_image": null,
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "well_dweller",
     "name": "Well Dweller",
     "steam_id": null,
