@@ -1297,6 +1297,16 @@
   ],
   "celeste": [
     {
+      "filename": "realme_rmx5061-1797087519.json",
+      "device_model": "Realme RMX5061",
+      "gpu": "Mali-G720-Immortalis MC12",
+      "ram": "12GB",
+      "storage": "222GB",
+      "notes": "audio a bit busted, 100% playeable",
+      "config_title": "Realme Gt 7",
+      "timestamp": 1797087519
+    },
+    {
       "filename": "samsung-sm_a176b-1784386916.json",
       "device_model": "Samsung SM-A176B",
       "gpu": "Mali-G68",
