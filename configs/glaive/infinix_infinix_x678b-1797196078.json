@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "version": "1.0",
+    "app_source": "winlator-mali-bionic",
+    "game_name": "Glaive",
+    "config_title": "GTA4_Mali-G57 MC2",
+    "notes": "Gráficos al mínimo, pueden activar la opción de definición, el rendimiento esperado es de 26-30fps estables. (yo uso un infinix note 30 pro, mediatek helio G99).",
+    "device": {
+      "manufacturer": "INFINIX",
+      "model": "Infinix X678B",
+      "soc": "Infinix-X678B",
+      "gpu": "Mali-G57 MC2",
+      "ram": "8GB",
+      "storage": "226GB"
+    },
+    "timestamp": 1797196078
+  },
+  "container": {
+    "wineVersion": "10.0-4-arm64ec-19",
+    "graphicsDriver": "wrapper-v2",
+    "graphicsDriverConfig": "gpuName=Device;presentMode=mailbox;bcnVersion=legacy;bcnEnabled=1;blacklistedExtensions=;syncFrame=0;bcnQuality=balanced;vulkanVersion=1.1;version=System;bcnEmulation=auto;maxDeviceMemory=4096;bcnKeepRaw=1;bcnEmulationCache=1;disablePresentWait=1;bcnTranscode=astc;bcnNativeDirect=1;resourceType=auto",
+    "dxwrapper": "dxvk+vkd3d",
+    "dxwrapperConfig": "version=1.11.0-async-arm64ec,framerate=0,async=1,asyncCache=0,vkd3dVersion=None,vkd3dLevel=12_1,ddrawrapper=none,csmt=3,gpuName=NVIDIA GeForce GTX 480,videoMemorySize=2048,strict_shader_math=1,OffscreenRenderingMode=fbo,renderer=gl,dxvkConfig=1,maxDeviceMemory=5",
+    "audioDriver": "pulseaudio-gn",
+    "emulator": "box64",
+    "box64Version": "0.4.1",
+    "box64Preset": "CUSTOM",
+    "box64PresetName": "Performance+",
+    "box64PresetVars": "BOX64_DYNAREC_SAFEFLAGS=1 BOX64_DYNAREC_FASTNAN=1 BOX64_DYNAREC_FASTROUND=1 BOX64_DYNAREC_X87DOUBLE=0 BOX64_DYNAREC_BIGBLOCK=3 BOX64_DYNAREC_STRONGMEM=0 BOX64_DYNAREC_FORWARD=1024 BOX64_DYNAREC_CALLRET=1 BOX64_DYNAREC_WAIT=1 BOX64_AVX=0 BOX64_MAXCPU=0 BOX64_UNITYPLAYER=0 BOX64_DYNAREC_WEAKBARRIER=0 BOX64_DYNAREC_ALIGNED_ATOMICS=0 BOX64_DYNAREC_DF=1 BOX64_DYNAREC_DIRTY=0 BOX64_DYNAREC_NATIVEFLAGS=1 BOX64_DYNAREC_PAUSE=0 BOX64_MMAP32=1",
+    "fexcoreVersion": "FEXCore-2612-unix",
+    "fexcorePreset": "PERFORMANCE",
+    "cpuList": "0,1,2,3,4,5,6,7",
+    "cpuListWoW64": "0,1,2,3,4,5,6,7",
+    "screenSize": "1280x720",
+    "wincomponents": "direct3d=1,directsound=0,directmusic=0,directshow=0,directplay=0,xaudio=0,vcrun2010=1,directinput=0",
+    "showFPS": true,
+    "fullscreenStretched": false,
+    "startupSelection": 2,
+    "ramBoosterEnabled": false,
+    "exclusiveXInput": true,
+    "emulationMode": "GAME_CONTROLLER",
+    "lc_all": "es_US.UTF-8",
+    "envVars": "WRAPPER_MAX_IMAGE_COUNT=0 WINEESYNC=1 PULSE_LATENCY_MSEC=45 WRAPPER_NO_PATCH_OPCONSTCOMP=1 GLADIO_NO_ERROR=1 MESA_SHADER_CACHE_MAX_SIZE=1024MB MESA_SHADER_CACHE_DISABLE=false mesa_glthread=true BOX64_LOG=0 DXVK_STATE_CACHE=1"
+  },
+  "shortcut": {
+    "name": "GTAIV",
+    "path": "F:\\Bannerhub & Winlator\\Grand Theft Auto IV - The Complete Edition\\GTAIV.exe",
+    "extraData": {
+      "extraData": {
+        "maliEnvMigration": 3
+      },
+      "gameVersion": "1.2.0.43",
+      "simTouchScreen": "0",
+      "screenSize": "800x600",
+      "graphicsDriver": "wrapper",
+      "graphicsDriverConfig": "gpuName=Device;presentMode=mailbox;bcnVersion=legacy;bcnEnabled=1;blacklistedExtensions=;syncFrame=0;bcnQuality=balanced;vulkanVersion=1.1;version=System;bcnEmulation=auto;maxDeviceMemory=4096;bcnKeepRaw=1;bcnEmulationCache=1;disablePresentWait=1;bcnTranscode=astc;bcnNativeDirect=1;resourceType=auto",
+      "dxwrapper": "dxvk+vkd3d",
+      "dxwrapperConfig": "version=1.10.3-async,framerate=0,async=1,asyncCache=0,vkd3dVersion=None,vkd3dLevel=11_1,ddrawrapper=none,csmt=3,gpuName=NVIDIA GeForce GTX 480,videoMemorySize=2048,strict_shader_math=1,OffscreenRenderingMode=fbo,renderer=gl,dxvkConfig=1,maxDeviceMemory=5",
+      "audioDriver": "pulseaudio-gn",
+      "emulator": "box64",
+      "midiSoundFont": "wt_210k_G.sf2",
+      "lc_all": "es_US.UTF-8",
+      "wincomponents": "direct3d=1,directsound=0,directmusic=0,directshow=0,directplay=0,xaudio=0,vcrun2010=1,directinput=0",
+      "fexcoreVersion": "FEXCore-2612-unix",
+      "fexcorePreset": "PERFORMANCE",
+      "box64Preset": "CUSTOM",
+      "ramBoosterEnabled": "0",
+      "ramBoosterToastEnabled": "1",
+      "ramBoosterProfile": "smart",
+      "ramBoosterCrisisThreshold": "90",
+      "ramBoosterPreCrisisThreshold": "83",
+      "ramBoosterCrisisIntensity": "45",
+      "ramBoosterPreCrisisIntensity": "20",
+      "startupSelection": "2",
+      "cpuList": "0,1,2,3,4,5,6,7",
+      "envVars": "GLADIO_NO_ERROR=1",
+      "postProcessing": "upscaler=0,upscalerSharpness=0.500,preset=0,presetStrength=0.650,brightness=0.000,contrast=0.000,gamma=1.000,hdr=0,fxaa=0,toon=0,crt=0,ntsc=0,sharpenMode=-1,sharpenLevel=3.000,fitWindow=0,frameGen=0,fgTarget=0,fgQuality=0,fpsLimit=30",
+      "controlsProfile": "4",
+      "box64Version": "WOWBox64-0.4.4-Hybrid"
+    }
+  }
+}
