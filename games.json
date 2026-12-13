@@ -1552,9 +1552,9 @@
     "name": "Glaive",
     "steam_id": null,
     "community_image": null,
-    "config_count": 5,
+    "config_count": 6,
     "adreno_count": 0,
-    "mali_count": 5
+    "mali_count": 6
   },
   {
     "id": "god_of_war",

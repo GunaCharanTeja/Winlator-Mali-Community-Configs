@@ -3425,6 +3425,16 @@
   ],
   "glaive": [
     {
+      "filename": "infinix_infinix_x678b-1797196078.json",
+      "device_model": "Infinix Infinix X678B",
+      "gpu": "Mali-G57 MC2",
+      "ram": "8GB",
+      "storage": "226GB",
+      "notes": "Gráficos al mínimo, pueden activar la opción de definición, el rendimiento esperado es de 26-30fps estables. (yo uso un infinix note 30 pro, mediatek helio G99).",
+      "config_title": "GTA4_Mali-G57 MC2",
+      "timestamp": 1797196078
+    },
+    {
       "filename": "xiaomi_2311drk48g-1794133596.json",
       "device_model": "Xiaomi 2311DRK48G",
       "gpu": "Mali-G615 MC6",
