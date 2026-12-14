@@ -1719,6 +1719,15 @@
     "mali_count": 1
   },
   {
+    "id": "half_life",
+    "name": "Half-Life",
+    "steam_id": null,
+    "community_image": "https://cdn2.steamgriddb.com/grid/394ece59a4580762692875bd4445d6d2.png",
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "half-life_2",
     "name": "Half-Life 2",
     "steam_id": null,

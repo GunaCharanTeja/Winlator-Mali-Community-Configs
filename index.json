@@ -4063,6 +4063,18 @@
       "timestamp": 1783606441
     }
   ],
+  "half_life": [
+    {
+      "filename": "xiaomi_22101316i-1797244400.json",
+      "device_model": "Xiaomi 22101316I",
+      "gpu": "Mali-G68 MC4",
+      "ram": "8GB",
+      "storage": "226GB",
+      "notes": "",
+      "config_title": "Xash3d Fwgs ( Half Life )",
+      "timestamp": 1797244400
+    }
+  ],
   "halo_reach": [
     {
       "filename": "xiaomi-2311drk48g-1791133108.json",
