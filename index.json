@@ -3169,6 +3169,16 @@
   ],
   "fifa_14": [
     {
+      "filename": "meizu_mblu_21-1797416893.json",
+      "device_model": "Meizu Mblu 21",
+      "gpu": "Mali-G57",
+      "ram": "6GB",
+      "storage": "110GB",
+      "notes": "unisoc t606",
+      "config_title": "Fifa 14",
+      "timestamp": 1797416893
+    },
+    {
       "filename": "vivo-i2301-1783464024.json",
       "device_model": "Vivo I2301",
       "gpu": "Mali-G610 MC4",
