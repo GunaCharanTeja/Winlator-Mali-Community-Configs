@@ -1875,6 +1875,16 @@
   ],
   "dead_space_3": [
     {
+      "filename": "xiaomi_2412dpc0ag-1797532846.json",
+      "device_model": "Xiaomi 2412DPC0AG",
+      "gpu": "Mali-G720 MC7",
+      "ram": "8GB",
+      "storage": "225GB",
+      "notes": "use drivers for more performance",
+      "config_title": "Poco X7 Pro",
+      "timestamp": 1797532846
+    },
+    {
       "filename": "vivo_v2452a-1796889164.json",
       "device_model": "Vivo V2452A",
       "gpu": "Mali-G720 MC7",
