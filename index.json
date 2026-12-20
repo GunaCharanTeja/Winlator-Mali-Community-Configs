@@ -1363,6 +1363,18 @@
       "timestamp": 1786152758
     }
   ],
+  "contender_2": [
+    {
+      "filename": "oppo_cph2761-1797793917.json",
+      "device_model": "Oppo CPH2761",
+      "gpu": "Mali-G720 MC7",
+      "ram": "8GB",
+      "storage": "223GB",
+      "notes": "",
+      "config_title": "Dimencity 8400",
+      "timestamp": 1797793917
+    }
+  ],
   "counter-strike": [
     {
       "filename": "realme-rmx5377-1784382475.json",
@@ -6442,6 +6454,16 @@
     }
   ],
   "raw_data": [
+    {
+      "filename": "oppo_cph2761-1797793891.json",
+      "device_model": "Oppo CPH2761",
+      "gpu": "Mali-G720 MC7",
+      "ram": "8GB",
+      "storage": "223GB",
+      "notes": "",
+      "config_title": "Dimencity 8400",
+      "timestamp": 1797793891
+    },
     {
       "filename": "oppo_cph2761-1797009882.json",
       "device_model": "Oppo CPH2761",
