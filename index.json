@@ -3019,6 +3019,16 @@
   ],
   "far_cry_3": [
     {
+      "filename": "oppo_cph2761-1797793936.json",
+      "device_model": "Oppo CPH2761",
+      "gpu": "Mali-G720 MC7",
+      "ram": "8GB",
+      "storage": "223GB",
+      "notes": "",
+      "config_title": "Dimencity 8400",
+      "timestamp": 1797793936
+    },
+    {
       "filename": "oppo_cph2761-1797010026.json",
       "device_model": "Oppo CPH2761",
       "gpu": "Mali-G720 MC7",

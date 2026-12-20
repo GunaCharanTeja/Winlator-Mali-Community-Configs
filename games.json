@@ -1345,9 +1345,9 @@
     "name": "Far Cry 3",
     "steam_id": null,
     "community_image": "https://cdn2.steamgriddb.com/grid/b4cfbad9003a02ad861681f4e74f62f4.png",
-    "config_count": 12,
+    "config_count": 13,
     "adreno_count": 0,
-    "mali_count": 12
+    "mali_count": 13
   },
   {
     "id": "far_cry_3_blood_dragon",
