@@ -7619,6 +7619,18 @@
       "timestamp": 1786482831
     }
   ],
+  "street_fighter_v": [
+    {
+      "filename": "xiaomi_2602dpt53g-1797765990.json",
+      "device_model": "Xiaomi 2602DPT53G",
+      "gpu": "Mali-G720 MC8",
+      "ram": "12GB",
+      "storage": "478GB",
+      "notes": "Dimen8500Ut",
+      "config_title": "STFV",
+      "timestamp": 1797765990
+    }
+  ],
   "street_fighter_x_tekken": [
     {
       "filename": "itel-itel_s665l-1786374419.json",

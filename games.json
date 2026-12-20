@@ -3465,6 +3465,15 @@
     "mali_count": 1
   },
   {
+    "id": "street_fighter_v",
+    "name": "Street Fighter V",
+    "steam_id": null,
+    "community_image": "https://cdn2.steamgriddb.com/grid/ad5696964a14d7506082670a061d8971.png",
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "street_fighter_x_tekken",
     "name": "Street Fighter X Tekken",
     "steam_id": null,
