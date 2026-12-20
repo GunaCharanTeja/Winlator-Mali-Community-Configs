@@ -4975,6 +4975,18 @@
       "timestamp": 1790189057
     }
   ],
+  "metro__last_light_redux": [
+    {
+      "filename": "oppo_cph2761-1797793957.json",
+      "device_model": "Oppo CPH2761",
+      "gpu": "Mali-G720 MC7",
+      "ram": "8GB",
+      "storage": "223GB",
+      "notes": "",
+      "config_title": "Dimencity 8400",
+      "timestamp": 1797793957
+    }
+  ],
   "mgsvtpp": [
     {
       "filename": "xiaomi-2311drk48g-1791433707.json",

@@ -2187,6 +2187,15 @@
     "mali_count": 1
   },
   {
+    "id": "metro__last_light_redux",
+    "name": "Metro: Last Light Redux",
+    "steam_id": null,
+    "community_image": "https://cdn2.steamgriddb.com/grid/aca2a876f9786bf5b71c62f25d0fac52.png",
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "mgsvtpp",
     "name": "mgsvtpp",
     "steam_id": null,
