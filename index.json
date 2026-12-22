@@ -3947,6 +3947,16 @@
   ],
   "gtavlauncher": [
     {
+      "filename": "infinix_infinix_x6855-1797953976.json",
+      "device_model": "Infinix Infinix X6855",
+      "gpu": "Mali-G57 MC2",
+      "ram": "8GB",
+      "storage": "225GB",
+      "notes": "Infinix note 50 pro\nHelio g100\n8gb ram\nMali g57",
+      "config_title": "Gta V Legacy",
+      "timestamp": 1797953976
+    },
+    {
       "filename": "tecno_tecno_ck7n-1795725165.json",
       "device_model": "Tecno TECNO CK7n",
       "gpu": "Mali-G57 MC2",
