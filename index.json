@@ -3619,6 +3619,16 @@
   ],
   "grand_theft_auto_iv__the_complete_edition": [
     {
+      "filename": "vivo_i2404-1798092865.json",
+      "device_model": "Vivo I2404",
+      "gpu": "Mali-G615 MC2",
+      "ram": "6GB",
+      "storage": "104GB",
+      "notes": "need to set all Ingane settings to low",
+      "config_title": "Gta 4 For Dimensity 7300",
+      "timestamp": 1798092865
+    },
+    {
       "filename": "infinix_infinix_x6891-1796983251.json",
       "device_model": "Infinix Infinix X6891",
       "gpu": "Mali-G720 MC7",
