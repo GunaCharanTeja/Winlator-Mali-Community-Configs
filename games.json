@@ -1359,6 +1359,15 @@
     "mali_count": 1
   },
   {
+    "id": "far_cry_4",
+    "name": "Far Cry 4",
+    "steam_id": null,
+    "community_image": "https://cdn2.steamgriddb.com/grid/ac5b64d7c19a68fd362caab7e566e6b0.png",
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "fear",
     "name": "FEAR",
     "steam_id": null,

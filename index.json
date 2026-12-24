@@ -3161,6 +3161,18 @@
       "timestamp": 1796812990
     }
   ],
+  "far_cry_4": [
+    {
+      "filename": "xiaomi_2311drk48g-1798070752.json",
+      "device_model": "Xiaomi 2311DRK48G",
+      "gpu": "Mali-G615 MC6",
+      "ram": "12GB",
+      "storage": "466GB",
+      "notes": "use driver",
+      "config_title": "30+ Fps",
+      "timestamp": 1798070752
+    }
+  ],
   "fear": [
     {
       "filename": "xiaomi-2412dpc0ai-1784228750.json",
