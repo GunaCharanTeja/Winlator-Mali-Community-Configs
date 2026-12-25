@@ -7609,6 +7609,18 @@
       "timestamp": 1791778294
     }
   ],
+  "ssfiv": [
+    {
+      "filename": "xiaomi_24116raccg-1798221865.json",
+      "device_model": "Xiaomi 24116RACCG",
+      "gpu": "Mali-G57 MC2",
+      "ram": "8GB",
+      "storage": "229GB",
+      "notes": "",
+      "config_title": "60fps",
+      "timestamp": 1798221865
+    }
+  ],
   "state_of_decay": [
     {
       "filename": "xiaomi-2511fpc34g-1784849761.json",
