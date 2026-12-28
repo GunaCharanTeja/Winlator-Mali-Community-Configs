@@ -1593,6 +1593,18 @@
       "timestamp": 1783632123
     }
   ],
+  "dark_souls__prepare_to_die_edition": [
+    {
+      "filename": "nubia_z2464n-1798419687.json",
+      "device_model": "Nubia Z2464N",
+      "gpu": "Mali-G57",
+      "ram": "8GB",
+      "storage": "222GB",
+      "notes": "Mali-G57 / Unisoc T8300",
+      "config_title": "Darcksouls",
+      "timestamp": 1798419687
+    }
+  ],
   "dark_souls__remastered": [
     {
       "filename": "oppo_cph2791-1793358873.json",
