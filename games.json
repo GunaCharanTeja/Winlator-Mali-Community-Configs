@@ -882,6 +882,15 @@
     "mali_count": 2
   },
   {
+    "id": "dead_space_2",
+    "name": "Dead Space 2",
+    "steam_id": null,
+    "community_image": "https://cdn2.steamgriddb.com/grid/44f856ba518d40087cc4190bb989d08a.png",
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "dead_space_3",
     "name": "Dead Space 3",
     "steam_id": null,
