@@ -876,10 +876,10 @@
     "id": "dead_space",
     "name": "Dead Space",
     "steam_id": null,
-    "community_image": "https://cdn2.steamgriddb.com/grid/f3835b15572ac9e8ee5b01d166dc357e.png",
-    "config_count": 1,
+    "community_image": "https://cdn2.steamgriddb.com/grid/eedaef969dec8965a0abdc5021efcc20.png",
+    "config_count": 2,
     "adreno_count": 0,
-    "mali_count": 1
+    "mali_count": 2
   },
   {
     "id": "dead_space_3",

@@ -1875,6 +1875,16 @@
   ],
   "dead_space": [
     {
+      "filename": "nubia_z2464n-1798418475.json",
+      "device_model": "Nubia Z2464N",
+      "gpu": "Mali-G57",
+      "ram": "8GB",
+      "storage": "222GB",
+      "notes": "Nubia Neo 3 (Unisoc T8300 / Mali-G57) - 800x600, Wrapper, DXVK 1.10.3, CPU4-7. Jugar sin internet.",
+      "config_title": "Dead Space (2008)",
+      "timestamp": 1798418475
+    },
+    {
       "filename": "samsung-sm_a217m-1789058047.json",
       "device_model": "Samsung SM-A217M",
       "gpu": "Mali-G52",
