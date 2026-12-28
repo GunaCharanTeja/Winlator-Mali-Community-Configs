@@ -351,6 +351,15 @@
     "mali_count": 1
   },
   {
+    "id": "beamng_drive",
+    "name": "BeamNG.drive",
+    "steam_id": null,
+    "community_image": null,
+    "config_count": 1,
+    "adreno_count": 0,
+    "mali_count": 1
+  },
+  {
     "id": "beastofreincarnation",
     "name": "BeastOfReincarnation",
     "steam_id": null,

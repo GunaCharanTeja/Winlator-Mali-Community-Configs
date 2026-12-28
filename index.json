@@ -757,6 +757,18 @@
       "timestamp": 1786907783
     }
   ],
+  "beamng_drive": [
+    {
+      "filename": "samsung_sm_a075m-1798462288.json",
+      "device_model": "Samsung SM-A075M",
+      "gpu": "Mali-G57 MC2",
+      "ram": "4GB",
+      "storage": "106GB",
+      "notes": "made this for the mali g99",
+      "config_title": "BeamNG Drive Techdemo",
+      "timestamp": 1798462288
+    }
+  ],
   "beastofreincarnation": [
     {
       "filename": "oppo-cph2737-1788855149.json",
