@@ -7197,6 +7197,18 @@
       "timestamp": 1784644519
     }
   ],
+  "security_hole": [
+    {
+      "filename": "vivo_v2249-1798606142.json",
+      "device_model": "Vivo V2249",
+      "gpu": "Mali-G52 MC2",
+      "ram": "6GB",
+      "storage": "104GB",
+      "notes": "gtg",
+      "config_title": "5g",
+      "timestamp": 1798606142
+    }
+  ],
   "sekiro_shadows_die_twice": [
     {
       "filename": "xiaomi-2606frt34i-1791563057.json",
