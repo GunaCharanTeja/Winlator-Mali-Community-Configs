@@ -1693,6 +1693,16 @@
   ],
   "dark_souls_iii": [
     {
+      "filename": "xiaomi_22041211ac-1798765782.json",
+      "device_model": "Xiaomi 22041211AC",
+      "gpu": "Mali-G610 MC6",
+      "ram": "8GB",
+      "storage": "226GB",
+      "notes": "Perfecttt,trust me",
+      "config_title": "Redmi K50i 8GO",
+      "timestamp": 1798765782
+    },
+    {
       "filename": "xiaomi_2311drk48g-1796183328.json",
       "device_model": "Xiaomi 2311DRK48G",
       "gpu": "Mali-G615 MC6",
