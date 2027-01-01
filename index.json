@@ -5775,6 +5775,18 @@
       "timestamp": 1784770533
     }
   ],
+  "nine_sols": [
+    {
+      "filename": "xiaomi_22041211ac-1798765938.json",
+      "device_model": "Xiaomi 22041211AC",
+      "gpu": "Mali-G610 MC6",
+      "ram": "8GB",
+      "storage": "226GB",
+      "notes": "perfectt,trust me",
+      "config_title": "REDMI K50i",
+      "timestamp": 1798765938
+    }
+  ],
   "no,_i'm_not_a_human": [
     {
       "filename": "oneplus-pgz110-1789611508.json",
